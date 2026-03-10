@@ -1,0 +1,7 @@
+omegaconf
+kornia
+einops
+imageio
+imageio[ffmpeg]
+easydict
+hickle
